@@ -7,7 +7,7 @@ metadata:
   license: MIT
   hermes:
     tags: [web3, bugbounty, immunefi, audit]
-    related_skills: [superagent-bug-bounty, solidity-bounty-audit]
+    related_skills: [agent-bug-bounty, solidity-bounty-audit]
 ---
 > These are reusable audit notes, not standing authorization. Verify current program scope and terms. Test only on authorized assets and local forks. Treat dates, prices, paths, accounts, tools, and prior program findings below as examples to recheck. Ask the user before spending money, submitting reports, publishing PoCs, or sending messages.
 
@@ -17,7 +17,7 @@ metadata:
 ## When to Use
 Trigger on: 'bug bounty', 'cari target baru', 'gas <program>', audit dispatch, dup-checking, or bounty report drafting for the current user.
 
-Complements the user-owned `superagent-bug-bounty` skill (technique/vuln-class depth lives there). This skill contains historical operating notes; confirm preferences with the current user.
+Complements the user-owned `agent-bug-bounty` skill (technique/vuln-class depth lives there). This skill contains historical operating notes; confirm preferences with the current user.
 
 ## Example operating preferences (confirm with current user)
 - **Free submit only by default; paid-submission programs only at high confidence.** Skip per-report-fee programs unless a finding is already fully verified and deduped — never deposit to 'explore'. On platforms with paid submissions (HackenProof-style), the fee is refunded for valid and duplicate reports but lost on invalid/out-of-scope ones, so the fee is a spam filter: treat a planned submission there as requiring the same bar as a final report. Deposit only AFTER the bug is proven, never before (a sitting balance creates pressure to submit weak findings). A reputation-gated platform is NOT a dead end: reputation has a free bootstrap — completing the profile (avatar, country, bio, social links) grants ~80 points with zero submissions, which unlocks the 50–100-point program tier; one Medium (+30) opens the 150-point tier. Check each program's exact gate (rep threshold, submission fee, KYC-at-payout, access conditions like 'code visible only with 1 prior paid Medium') on its own page before dismissing it, and prefer programs with a nonzero 'total rewards paid' figure — a $0-paid program with hundreds of submissions signals hostile triage.

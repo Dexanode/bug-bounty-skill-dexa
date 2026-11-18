@@ -19,7 +19,7 @@ cp -R bug-bounty-skill-dexa/skills/bug-bounty-triage ~/.codex/skills/
 | --- | --- |
 | Memilih target, memeriksa scope dan duplikasi | `bug-bounty-triage` |
 | Menjalankan alur operasional bounty Web3 | `web3-bounty-ops` |
-| Alur umum audit Web3 dan web/API | `superagent-bug-bounty` |
+| Alur umum audit Web3 dan web/API | `agent-bug-bounty` |
 | Review manual kontrak Solidity | `solidity-bounty-audit` |
 | Audit Solana/Anchor umum | `solana-bounty-workflow` |
 | Catatan audit Solana dengan contoh marginfi-v2 | `solana-bounty-hunting` |

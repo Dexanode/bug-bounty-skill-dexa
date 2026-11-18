@@ -234,7 +234,7 @@ Package integrity note: absorbed package retains original `SKILL.md` and all sup
 
 **Use hack-skills for methodology:**
 - Load `hack` skill for routing / attack surface mapping (P0 entry point for 101 hack-skills installed via `hermes skills tap add yaklang/hack-skills`)
-- Load `superagent-bug-bounty` for CodeHawks-specific bounty hunting with AI agent workflow
+- Load `agent-bug-bounty` for CodeHawks-specific bounty hunting with AI agent workflow
 - Load `web3-bug-bounty` for on-chain recon: EIP-1967 proxy detection, function selector extraction, EIP-7702 delegation detection, The Graph subgraph querying, and vesting contract scanning
 - Load `defi-attack-patterns` for DeFi-specific (flash loans, oracle, MEV)
 - Load `smart-contract-vulnerabilities` for Solidity patterns

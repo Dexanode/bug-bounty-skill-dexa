@@ -5,14 +5,14 @@ author: hermes-curator
 license: MIT
 description: Use when the user starts a Web3 bug bounty target.
 tags: [web3, security, bounty]
-related_skills: [superagent-bug-bounty, hack]
+related_skills: [agent-bug-bounty, hack]
 ---
 > These are reusable audit notes, not standing authorization. Verify current program scope and terms. Test only on authorized assets and local forks. Treat dates, prices, paths, accounts, tools, and prior program findings below as examples to recheck. Ask the user before spending money, submitting reports, publishing PoCs, or sending messages.
 
 
 # Bug Bounty Triage
 
-Workflow for vetting and starting a Web3 bug bounty target. Hunting technique lives in the user-installed `superagent-bug-bounty` / `hack-skills` packs — this skill covers getting from 'a program link' to 'a clean, prioritized attack surface'.
+Workflow for vetting and starting a Web3 bug bounty target. Hunting technique lives in the user-installed `agent-bug-bounty` / `hack-skills` packs — this skill covers getting from 'a program link' to 'a clean, prioritized attack surface'.
 
 ## User context
 - User is 0xDexa: casual Indonesian ('bro/gue/lu' register), wants fast conclusions, Web3 focus (EVM, Solana, DeFi).

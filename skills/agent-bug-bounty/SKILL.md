@@ -1,5 +1,5 @@
 ---
-name: superagent-bug-bounty
+name: agent-bug-bounty
 description: >
   Full-spectrum bug bounty hunting agent — smart contract audit, web/API pentest, exploit
   PoC development, severity assessment, and report submission. Covers Web3 (Solidity, DeFi,

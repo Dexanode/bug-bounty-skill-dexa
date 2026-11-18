@@ -7,7 +7,7 @@ license: MIT
 metadata:
   hermes:
     tags: [security, solidity, bug-bounty, web3]
-    related_skills: [hack-skills:smart-contract-vulnerabilities, hack-skills:defi-attack-patterns, superagent-bug-bounty]
+    related_skills: [hack-skills:smart-contract-vulnerabilities, hack-skills:defi-attack-patterns, agent-bug-bounty]
 ---
 > These are reusable audit notes, not standing authorization. Verify current program scope and terms. Test only on authorized assets and local forks. Treat dates, prices, paths, accounts, tools, and prior program findings below as examples to recheck. Ask the user before spending money, submitting reports, publishing PoCs, or sending messages.
 
