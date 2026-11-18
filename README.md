@@ -1,37 +1,50 @@
 # Bug Bounty Skills Dexa
 
-Kumpulan 10 skill untuk membantu alur bug bounty Web3, Solidity, Solana, PoC Foundry, dan review laporan. Materi berasal dari arsip ZIP yang diberikan pemilik repo. Banyak catatan teknis memuat contoh program dan kondisi pada waktu tertentu; selalu cek ulang scope, aturan, versi kode, dan data live sebelum dipakai.
+Kumpulan 10 skill untuk membantu riset bug bounty Web3: memilih target, mengaudit Solidity atau Solana, membuat PoC lokal, dan memeriksa laporan. Repo ini **private** dan dibagikan melalui undangan GitHub.
 
-## Mulai cepat
+## Akses dan instalasi
 
-1. Clone repo ini.
-2. Salin folder skill yang dibutuhkan dari `skills/` ke direktori skill agent Anda (untuk Codex: `$CODEX_HOME/skills/`, biasanya `~/.codex/skills/`). Setiap folder harus tetap berisi `SKILL.md` dan subfolder `references/` bila ada.
-3. Mulai chat baru, lalu sebutkan nama skill dan target yang **diizinkan**. Contoh: `Pakai $bug-bounty-triage untuk cek scope program <URL>, lalu rangkum apakah layak diaudit.`
+1. Terima undangan kolaborator dari GitHub. Pastikan akun GitHub yang dipakai untuk `git clone` adalah akun yang menerima undangan.
+2. Clone repo dan salin skill yang dibutuhkan ke direktori skill Codex. Salin **seluruh folder** agar file `references/` tetap terbawa.
+3. Mulai chat Codex baru, lalu sebutkan nama skill dan target yang ingin dikerjakan.
 
 ```bash
 git clone https://github.com/Dexanode/bug-bounty-skill-dexa.git
+mkdir -p ~/.codex/skills
 cp -R bug-bounty-skill-dexa/skills/bug-bounty-triage ~/.codex/skills/
 ```
+
+Contoh prompt: `Pakai $bug-bounty-triage untuk cek scope program <URL> dan rangkum peluang auditnya.`
+
+Untuk memasang semua skill sekaligus:
+
+```bash
+cp -R bug-bounty-skill-dexa/skills/. ~/.codex/skills/
+```
+
+Jika clone meminta login atau menghasilkan `Repository not found`, periksa apakah undangan sudah diterima dan akun GitHub yang aktif punya akses ke repo private ini. Bila `$CODEX_HOME` diatur ke lokasi lain, gunakan `$CODEX_HOME/skills/` sebagai tujuan salin.
 
 ## Pilih skill
 
 | Kebutuhan | Skill |
 | --- | --- |
-| Memilih target, memeriksa scope dan duplikasi | `bug-bounty-triage` |
-| Menjalankan alur operasional bounty Web3 | `web3-bounty-ops` |
-| Alur umum audit Web3 dan web/API | `agent-bug-bounty` |
-| Review manual kontrak Solidity | `solidity-bounty-audit` |
-| Audit Solana/Anchor umum | `solana-bounty-workflow` |
-| Catatan audit Solana dengan contoh marginfi-v2 | `solana-bounty-hunting` |
-| PoC pada fork Foundry | `foundry-fork-poc` |
-| Pengujian invariant Foundry | `foundry-invariant-harness` |
-| Audit bug cakupan epoch lock | `epoch-lock-scoping-audit` |
-| Memeriksa draft laporan sebelum dikirim | `bounty-report-review` |
+| Memilih target, memeriksa scope dan duplikasi | [`bug-bounty-triage`](skills/bug-bounty-triage/SKILL.md) |
+| Mengelola alur riset bounty Web3 | [`web3-bounty-ops`](skills/web3-bounty-ops/SKILL.md) |
+| Audit umum Web3 dan web/API | [`agent-bug-bounty`](skills/agent-bug-bounty/SKILL.md) |
+| Review manual kontrak Solidity | [`solidity-bounty-audit`](skills/solidity-bounty-audit/SKILL.md) |
+| Audit Solana/Anchor umum | [`solana-bounty-workflow`](skills/solana-bounty-workflow/SKILL.md) |
+| Catatan Solana dengan contoh marginfi-v2 | [`solana-bounty-hunting`](skills/solana-bounty-hunting/SKILL.md) |
+| PoC pada fork Foundry | [`foundry-fork-poc`](skills/foundry-fork-poc/SKILL.md) |
+| Pengujian invariant Foundry | [`foundry-invariant-harness`](skills/foundry-invariant-harness/SKILL.md) |
+| Audit cakupan epoch lock | [`epoch-lock-scoping-audit`](skills/epoch-lock-scoping-audit/SKILL.md) |
+| Review draft laporan sebelum dikirim | [`bounty-report-review`](skills/bounty-report-review/SKILL.md) |
 
-## Contoh permintaan
+## Contoh penggunaan
 
-- `Pakai $solidity-bounty-audit untuk review repo <URL> pada commit <SHA>; mulai dari aturan program dan known issues.`
-- `Pakai $foundry-fork-poc untuk buat PoC lokal dari kandidat ini. Jangan kirim transaksi mainnet.`
-- `Pakai $bounty-report-review untuk cek draft ini terhadap scope, bukti, dan langkah reproduksi.`
+- `Pakai $solidity-bounty-audit untuk review repo <URL> pada commit <SHA>. Mulai dari aturan program dan known issues.`
+- `Pakai $foundry-fork-poc untuk membuktikan kandidat ini di fork lokal. Jangan kirim transaksi mainnet.`
+- `Pakai $bounty-report-review untuk cek scope, bukti, dan langkah reproduksi pada draft ini.`
 
-Gunakan hanya pada aset milik sendiri atau program yang memberi izin. Siapkan laporan dan PoC secara lokal terlebih dahulu; publikasi atau pengiriman laporan mengikuti keputusan pengguna dan aturan program. Detail program, harga, path lokal, dan tool dalam skill adalah catatan historis, bukan jaminan masih berlaku.
+## Batas penggunaan
+
+Gunakan hanya pada aset milik sendiri atau program yang mengizinkan pengujian. Verifikasi ulang scope, aturan, versi kode, dan data live sebelum mengikuti catatan teknis di dalam skill. Path lokal, harga, dan temuan program tertentu adalah contoh historis. Siapkan PoC dan laporan secara lokal; publikasi atau pengiriman mengikuti persetujuan pengguna dan aturan program.
