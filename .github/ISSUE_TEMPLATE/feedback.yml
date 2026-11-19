@@ -1,0 +1,63 @@
+name: Feedback skill
+description: Bagikan pengalaman memakai skill di repo ini.
+title: "[Feedback] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Terima kasih sudah mencoba skill ini. Form ini untuk masukan penggunaan, bukan untuk laporan kerentanan target bounty. Jangan sertakan token, kredensial, data pribadi, atau detail temuan yang belum boleh dibagikan.
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Skill yang digunakan
+      options:
+        - agent-bug-bounty
+        - api-authorization-and-bola
+        - bounty-report-review
+        - bug-bounty-triage
+        - business-logic-vulnerabilities
+        - defi-attack-patterns
+        - epoch-lock-scoping-audit
+        - foundry-fork-poc
+        - foundry-invariant-harness
+        - smart-contract-vulnerabilities
+        - solana-bounty-hunting
+        - solana-bounty-workflow
+        - solidity-bounty-audit
+        - spa-api-recon
+        - web3-bounty-ops
+        - Beberapa skill
+    validations:
+      required: true
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Agent yang dipakai
+      options:
+        - Codex
+        - Muse Code
+        - Agent lain
+    validations:
+      required: true
+  - type: textarea
+    id: task
+    attributes:
+      label: Tugas yang dicoba
+      description: Jelaskan secara umum tanpa membagikan target atau data sensitif.
+      placeholder: Misalnya, memetakan API dApp atau meninjau logika vault.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Apa yang berhasil atau membingungkan?
+      description: Sebutkan langkah, instruksi, atau hasil yang perlu diperbaiki.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Saran perbaikan
+      description: Opsional. Tulis perubahan yang paling membantu menurutmu.
+    validations:
+      required: false

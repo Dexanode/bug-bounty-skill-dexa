@@ -90,3 +90,7 @@ Mulai dari skill alur kerja, lalu buka skill teknis sesuai permukaan target. And
 ## Batas penggunaan
 
 Gunakan hanya pada aset milik sendiri atau program yang mengizinkan pengujian. Verifikasi ulang scope, aturan, versi kode, dan data live sebelum mengikuti catatan teknis di dalam skill. Path lokal, harga, dan temuan program tertentu adalah contoh historis. Siapkan PoC dan laporan secara lokal; publikasi atau pengiriman mengikuti persetujuan pengguna dan aturan program.
+
+## Feedback untuk pengguna yang diundang
+
+Setelah mencoba skill, buka [form feedback](https://github.com/Dexanode/bug-bounty-skill-dexa/issues/new?template=feedback.yml) dan ceritakan skill yang dipakai, tugasnya, apa yang membantu atau membingungkan, serta saran perbaikan. Form ini memakai GitHub Issues di repo private, jadi gunakan akun yang telah menerima undangan. Jangan masukkan kredensial, data pribadi, atau detail temuan bounty yang belum boleh dibagikan.
