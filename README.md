@@ -1,6 +1,6 @@
 # Bug Bounty Skills Dexa
 
-Kumpulan 10 skill untuk membantu riset bug bounty Web3: memilih target, mengaudit Solidity atau Solana, membuat PoC lokal, dan memeriksa laporan. Repo ini **private** dan dibagikan melalui undangan GitHub.
+Kumpulan 15 skill untuk membantu riset bug bounty Web3: memilih target, mengaudit Solidity atau Solana, membuat PoC lokal, dan memeriksa laporan. Repo ini **private** dan dibagikan melalui undangan GitHub.
 
 ## Akses dan instalasi
 
@@ -26,6 +26,10 @@ Jika clone meminta login atau menghasilkan `Repository not found`, periksa apaka
 
 ## Pilih skill
 
+Mulai dari skill alur kerja, lalu buka skill teknis sesuai permukaan target. Anda tidak perlu memasang semuanya.
+
+### Alur kerja
+
 | Kebutuhan | Skill |
 | --- | --- |
 | Memilih target, memeriksa scope dan duplikasi | [`bug-bounty-triage`](skills/bug-bounty-triage/SKILL.md) |
@@ -39,11 +43,22 @@ Jika clone meminta login atau menghasilkan `Repository not found`, periksa apaka
 | Audit cakupan epoch lock | [`epoch-lock-scoping-audit`](skills/epoch-lock-scoping-audit/SKILL.md) |
 | Review draft laporan sebelum dikirim | [`bounty-report-review`](skills/bounty-report-review/SKILL.md) |
 
+### Teknik khusus
+
+| Kebutuhan | Skill |
+| --- | --- |
+| Pola ekonomi DeFi, oracle, vault, dan bridge | [`defi-attack-patterns`](skills/defi-attack-patterns/SKILL.md) |
+| Kelas bug Solidity/EVM dan pembuktian prasyarat | [`smart-contract-vulnerabilities`](skills/smart-contract-vulnerabilities/SKILL.md) |
+| Otorisasi API, BOLA/IDOR, dan mass assignment | [`api-authorization-and-bola`](skills/api-authorization-and-bola/SKILL.md) |
+| Celah alur bisnis, akuntansi, dan transisi status | [`business-logic-vulnerabilities`](skills/business-logic-vulnerabilities/SKILL.md) |
+| Pemetaan endpoint dari SPA, bundle, dan dokumentasi API | [`spa-api-recon`](skills/spa-api-recon/SKILL.md) |
+
 ## Contoh penggunaan
 
 - `Pakai $solidity-bounty-audit untuk review repo <URL> pada commit <SHA>. Mulai dari aturan program dan known issues.`
 - `Pakai $foundry-fork-poc untuk membuktikan kandidat ini di fork lokal. Jangan kirim transaksi mainnet.`
 - `Pakai $bounty-report-review untuk cek scope, bukti, dan langkah reproduksi pada draft ini.`
+- `Pakai $spa-api-recon untuk petakan endpoint dari aplikasi <URL>, lalu gunakan $api-authorization-and-bola pada endpoint yang terkonfirmasi.`
 
 ## Batas penggunaan
 
