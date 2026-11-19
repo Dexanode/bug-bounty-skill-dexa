@@ -2,16 +2,24 @@
 
 Kumpulan 15 skill untuk membantu riset bug bounty Web3: memilih target, mengaudit Solidity atau Solana, membuat PoC lokal, dan memeriksa laporan. Repo ini **private** dan dibagikan melalui undangan GitHub.
 
-## Akses dan instalasi
+## Akses repo private
 
-1. Terima undangan kolaborator dari GitHub. Pastikan akun GitHub yang dipakai untuk `git clone` adalah akun yang menerima undangan.
-2. Clone repo dan salin skill yang dibutuhkan ke direktori skill Codex. Salin **seluruh folder** agar file `references/` tetap terbawa.
-3. Mulai chat Codex baru, lalu sebutkan nama skill dan target yang ingin dikerjakan.
+Terima undangan kolaborator GitHub lebih dulu. Gunakan akun yang menerima undangan saat menjalankan `git clone`:
 
 ```bash
 git clone https://github.com/Dexanode/bug-bounty-skill-dexa.git
+cd bug-bounty-skill-dexa
+```
+
+Jika muncul `Repository not found`, pastikan undangan sudah diterima dan akun GitHub yang aktif memiliki akses.
+
+## Pakai di Codex
+
+Salin skill yang dibutuhkan ke direktori skill Codex. Salin **seluruh folder** agar file `references/` tetap terbawa, lalu mulai chat baru dan sebutkan nama skill serta targetnya.
+
+```bash
 mkdir -p ~/.codex/skills
-cp -R bug-bounty-skill-dexa/skills/bug-bounty-triage ~/.codex/skills/
+cp -R skills/bug-bounty-triage ~/.codex/skills/
 ```
 
 Contoh prompt: `Pakai $bug-bounty-triage untuk cek scope program <URL> dan rangkum peluang auditnya.`
@@ -19,10 +27,29 @@ Contoh prompt: `Pakai $bug-bounty-triage untuk cek scope program <URL> dan rangk
 Untuk memasang semua skill sekaligus:
 
 ```bash
-cp -R bug-bounty-skill-dexa/skills/. ~/.codex/skills/
+cp -R skills/. ~/.codex/skills/
 ```
 
-Jika clone meminta login atau menghasilkan `Repository not found`, periksa apakah undangan sudah diterima dan akun GitHub yang aktif punya akses ke repo private ini. Bila `$CODEX_HOME` diatur ke lokasi lain, gunakan `$CODEX_HOME/skills/` sebagai tujuan salin.
+Bila `$CODEX_HOME` diatur ke lokasi lain, gunakan `$CODEX_HOME/skills/` sebagai tujuan salin.
+
+## Pakai di Muse Code
+
+Panduan ini untuk **Muse Code**, agent coding yang mendukung format `SKILL.md`. Dari folder repo yang sudah di-clone, validasi dan instal skill yang diperlukan:
+
+```bash
+muse skills validate ./skills/bug-bounty-triage
+muse skills install ./skills/bug-bounty-triage --scope user
+muse skills list
+muse skills inspect bug-bounty-triage
+```
+
+Untuk menginstal semua skill ke akun Muse Code:
+
+```bash
+for skill in skills/*; do muse skills validate "$skill" && muse skills install "$skill" --scope user; done
+```
+
+Di sesi Muse Code, ketik `/skills` untuk melihat skill yang tersedia, lalu jalankan `/bug-bounty-triage` atau minta Muse memakai skill tersebut dalam prompt. Setelah menambah skill saat sesi sedang berjalan, gunakan `/skills reload` bila belum muncul. Muse Code juga dapat membaca skill pribadi Codex dari `~/.codex/skills/` secara default; jika skill sudah terpasang di sana, cek dengan `muse skills list` sebelum memasang salinan kedua.
 
 ## Pilih skill
 
